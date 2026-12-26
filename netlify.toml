@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/portfolio_website_mohammad_fahrul_ilham_navy_gold.html"
+  status = 200
